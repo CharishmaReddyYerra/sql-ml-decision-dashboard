@@ -1,0 +1,68 @@
+{
+  "dataset_url": "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/titanic.csv",
+  "raw_rows": 891,
+  "modeled_rows": 712,
+  "survival_rate": 0.4045,
+  "test_brier_score": 0.1252,
+  "cohorts": [
+    {
+      "class": "First",
+      "sex": "female",
+      "passengers": 94,
+      "survival_rate": 0.968
+    },
+    {
+      "class": "First",
+      "sex": "male",
+      "passengers": 122,
+      "survival_rate": 0.369
+    },
+    {
+      "class": "Second",
+      "sex": "female",
+      "passengers": 76,
+      "survival_rate": 0.921
+    },
+    {
+      "class": "Second",
+      "sex": "male",
+      "passengers": 108,
+      "survival_rate": 0.157
+    },
+    {
+      "class": "Third",
+      "sex": "female",
+      "passengers": 144,
+      "survival_rate": 0.5
+    },
+    {
+      "class": "Third",
+      "sex": "male",
+      "passengers": 347,
+      "survival_rate": 0.135
+    }
+  ],
+  "thresholds": [
+    {
+      "threshold": 0.3,
+      "tp": 61,
+      "fp": 26,
+      "tn": 82,
+      "fn": 9
+    },
+    {
+      "threshold": 0.5,
+      "tp": 49,
+      "fp": 15,
+      "tn": 93,
+      "fn": 21
+    },
+    {
+      "threshold": 0.7,
+      "tp": 39,
+      "fp": 3,
+      "tn": 105,
+      "fn": 31
+    }
+  ]
+}

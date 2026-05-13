@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SQL-to-ML Decision Dashboard</title>
+  <style>
+    body { font-family: Inter, system-ui, sans-serif; margin: 0; background: #f7f9fc; color: #172033; }
+    main { max-width: 980px; margin: 0 auto; padding: 48px 20px; }
+    h1 { font-size: 42px; margin-bottom: 8px; }
+    .lede { color: #405066; font-size: 18px; line-height: 1.55; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 28px 0; }
+    .metric { background: white; border: 1px solid #dfe6ef; border-radius: 8px; padding: 18px; }
+    .metric strong { display: block; font-size: 26px; color: #2563eb; }
+    table { width: 100%; border-collapse: collapse; background: white; margin: 18px 0 32px; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid #e6ebf2; text-align: left; }
+    th { background: #eff6ff; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>SQL-to-ML Decision Dashboard</h1>
+  <p class="lede">A SQLite-backed analytics pipeline and logistic decision baseline on the public Titanic dataset. The report connects cohort SQL, model scoring, and threshold tradeoffs.</p>
+  <section class="grid">
+    <div class="metric"><span>Raw rows</span><strong>891</strong></div>
+    <div class="metric"><span>Modeled rows</span><strong>712</strong></div>
+    <div class="metric"><span>Survival rate</span><strong>0.4045</strong></div>
+    <div class="metric"><span>Brier score</span><strong>0.1252</strong></div>
+  </section>
+  <h2>SQL Cohort Summary</h2>
+  <table><thead><tr><th>class</th><th>sex</th><th>passengers</th><th>survival_rate</th></tr></thead><tbody><tr><td>First</td><td>female</td><td>94</td><td>0.968</td></tr><tr><td>First</td><td>male</td><td>122</td><td>0.369</td></tr><tr><td>Second</td><td>female</td><td>76</td><td>0.921</td></tr><tr><td>Second</td><td>male</td><td>108</td><td>0.157</td></tr><tr><td>Third</td><td>female</td><td>144</td><td>0.5</td></tr><tr><td>Third</td><td>male</td><td>347</td><td>0.135</td></tr></tbody></table>
+  <h2>Threshold Tradeoffs</h2>
+  <table><thead><tr><th>threshold</th><th>tp</th><th>fp</th><th>tn</th><th>fn</th></tr></thead><tbody><tr><td>0.3</td><td>61</td><td>26</td><td>82</td><td>9</td></tr><tr><td>0.5</td><td>49</td><td>15</td><td>93</td><td>21</td></tr><tr><td>0.7</td><td>39</td><td>3</td><td>105</td><td>31</td></tr></tbody></table>
+</main>
+</body>
+</html>
